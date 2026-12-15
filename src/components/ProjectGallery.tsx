@@ -15,12 +15,12 @@ interface ProjectGalleryProps {
 }
 
 const PRIMARY_TABS = [
-  { id: 'all', label: 'All Work', icon: Layers },
-  { id: 'figma', label: 'Figma (UI/UX)', icon: Figma },
+  { id: 'all', label: 'All Projects', icon: Layers },
+  { id: 'figma', label: 'Figma / UI/UX', icon: Figma },
   { id: 'behance', label: 'Behance', icon: Globe },
-  { id: 'old-portfolio', label: 'Web Design & Dev', icon: Code2 },
+  { id: 'old-portfolio', label: 'Web Development', icon: Code2 },
   { id: 'graphic', label: 'Graphic Design', icon: Palette },
-  { id: 'video', label: 'Video (Motion Video)', icon: Film },
+  { id: 'video', label: 'Video & Motion', icon: Film },
 ] as const;
 
 const WEB_SUB_FILTERS = [
@@ -108,14 +108,14 @@ export function ProjectGallery({
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
         <div>
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/25 text-[#38BDF8] text-xs font-semibold w-fit mb-3">
-            <span>WORK ARCHIVE · {projects.length} PROJECTS</span>
+            <span>PORTFOLIO ARCHIVE · {projects.length} PROJECTS</span>
           </div>
-          <h2 className="font-heading font-bold text-3xl sm:text-4xl md:text-5xl text-[#F8FAFC] tracking-tight">
-            Figma, Behance, Web, Graphic & Motion
-          </h2>
+          <h1 className="font-heading font-bold text-3xl sm:text-4xl md:text-5xl text-[#F8FAFC] tracking-tight">
+            Selected Works &amp; Case Studies
+          </h1>
         </div>
         <p className="text-slate-400 text-sm md:text-base max-w-md">
-          Separated tracks for <strong className="text-slate-200">Figma</strong>, <strong className="text-slate-200">Behance</strong>, <strong className="text-slate-200">Web Design & Dev (GitHub + Live)</strong>, <strong className="text-slate-200">Graphic Design</strong>, and categorized <strong className="text-slate-200">Motion Videos</strong>.
+          Filter across <strong className="text-slate-200">Figma / UI/UX</strong>, <strong className="text-slate-200">Behance</strong>, <strong className="text-slate-200">Web Development</strong>, <strong className="text-slate-200">Graphic Design</strong>, and <strong className="text-slate-200">Video &amp; Motion</strong>.
         </p>
       </div>
 
@@ -257,6 +257,17 @@ export function ProjectGallery({
                         <p className="text-slate-300 text-sm line-clamp-2 mt-2 leading-relaxed font-normal">
                           {project.description}
                         </p>
+
+                        <div className="flex flex-wrap gap-1.5 mt-3.5">
+                          {project.tags.slice(0, 3).map((tag) => (
+                            <span
+                              key={tag}
+                              className="px-2.5 py-0.5 rounded-full bg-[#0B0F17] border border-slate-700/70 text-[11px] font-medium text-slate-300"
+                            >
+                              {tag}
+                            </span>
+                          ))}
+                        </div>
                       </div>
 
                       <div className="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-slate-800">
@@ -307,7 +318,7 @@ export function ProjectGallery({
                         </div>
 
                         <div className="flex items-center gap-1.5 text-xs font-semibold text-[#38BDF8] shrink-0">
-                          <span>Case Study</span>
+                          <span>View Case Study</span>
                           <ArrowUpRight className="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                         </div>
                       </div>

@@ -109,6 +109,13 @@ function DualSidedFrame3D({
 
   useFrame((state, delta) => {
     if (!groupRef.current) return;
+    const reduced = typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduced) {
+      groupRef.current.rotation.x = 0;
+      groupRef.current.rotation.y = 0;
+      groupRef.current.position.y = 0;
+      return;
+    }
     const t = state.clock.getElapsedTime();
     const targetX = mouseY * 0.14;
     const targetY = mouseX * 0.22 + Math.sin(t * 0.4) * 0.08;
@@ -189,8 +196,8 @@ export function FloatingCreativeSculpture({ onSelectProjectById }: FloatingCreat
       className="w-full relative rounded-3xl overflow-hidden glass-panel p-4 sm:p-5 select-none"
     >
       <div className="flex items-center justify-between gap-2 pb-3 border-b border-slate-800">
-        <div className="flex items-center gap-2">
-          <span className="w-2 h-2 rounded-full bg-[#38BDF8]" />
+        <div className="flex items-center gap-2 min-w-0 flex-1">
+          <span className="w-2 h-2 rounded-full bg-[#38BDF8] shrink-0" />
           <span className="text-xs font-medium text-slate-300 truncate">{active.title}</span>
         </div>
         <span className="px-2.5 py-0.5 rounded-full bg-indigo-500/15 border border-indigo-500/30 text-[11px] font-medium text-[#38BDF8] shrink-0">

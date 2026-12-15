@@ -84,6 +84,16 @@ import vigneshLogoSvg from '../assets/Logos/logo.svg';
 import robinsonHomesPdf from '../assets/PPT/Robinson Homes.pdf';
 import sflIamConferencePdf from '../assets/PPT/SFL_Worldwide___IAM_Conference_2026_20260727092005.pdf';
 
+// --- Video Posters (WebP) ---
+import coffeePoster from '../assets/posters/coffee-poster.webp';
+import miniaturePoster from '../assets/posters/miniature-poster.webp';
+import ai3dPoster from '../assets/posters/ai-3d-poster.webp';
+import saasPoster from '../assets/posters/saas-poster.webp';
+import connectoPoster from '../assets/posters/connecto-poster.webp';
+import arivuPoster from '../assets/posters/arivu-poster.webp';
+import illustrationPoster from '../assets/posters/illustration-poster.webp';
+import creVideoPoster from '../assets/posters/cre-video-poster.webp';
+
 export const ASSETS = {
   videos: {
     coffeeAnimation: coffeeVideo,
@@ -163,6 +173,16 @@ export const ASSETS = {
   presentations: {
     robinsonHomes: robinsonHomesPdf,
     sflIamConference: sflIamConferencePdf,
+  },
+  posters: {
+    coffee: coffeePoster,
+    miniature: miniaturePoster,
+    ai3d: ai3dPoster,
+    saas: saasPoster,
+    connecto: connectoPoster,
+    arivu: arivuPoster,
+    illustration: illustrationPoster,
+    creVideo: creVideoPoster,
   },
 };
 

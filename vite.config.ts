@@ -12,6 +12,19 @@ export default defineConfig({
   },
   build: {
     sourcemap: false,
+    chunkSizeWarningLimit: 750,
+    rollupOptions: {
+      output: {
+        manualChunks(id) {
+          if (id.includes('node_modules/three/') || id.includes('node_modules/three-stdlib/')) {
+            return 'three-core';
+          }
+          if (id.includes('node_modules/framer-motion/')) {
+            return 'motion-vendor';
+          }
+        },
+      },
+    },
   },
   server: {
     watch: {

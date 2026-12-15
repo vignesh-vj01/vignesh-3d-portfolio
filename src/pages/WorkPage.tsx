@@ -32,12 +32,38 @@ export function WorkPage({ onSelectProject }: WorkPageProps) {
     } else if (tab === 'web-dev') {
       setActiveCategory('old-portfolio');
       setActiveSubFilter(sub || 'all');
+    } else if (tab === 'branding') {
+      setActiveCategory('graphic');
+      setActiveSubFilter('branding');
     } else if (legacyCat) {
-      if (legacyCat === 'ui-ux') setActiveCategory('figma');
-      else if (legacyCat === 'motion' || legacyCat === 'video') setActiveCategory('video');
-      else if (legacyCat === 'branding' || legacyCat === 'social-media') setActiveCategory('graphic');
-      else setActiveCategory('all');
-      setActiveSubFilter('all');
+      if (
+        legacyCat === 'figma' ||
+        legacyCat === 'behance' ||
+        legacyCat === 'old-portfolio' ||
+        legacyCat === 'graphic' ||
+        legacyCat === 'video'
+      ) {
+        setActiveCategory(legacyCat);
+        setActiveSubFilter(sub || 'all');
+      } else if (legacyCat === 'web-dev') {
+        setActiveCategory('old-portfolio');
+        setActiveSubFilter(sub || 'all');
+      } else if (legacyCat === 'ui-ux') {
+        setActiveCategory('figma');
+        setActiveSubFilter('all');
+      } else if (legacyCat === 'motion') {
+        setActiveCategory('video');
+        setActiveSubFilter('all');
+      } else if (legacyCat === 'branding') {
+        setActiveCategory('graphic');
+        setActiveSubFilter('branding');
+      } else if (legacyCat === 'social-media') {
+        setActiveCategory('graphic');
+        setActiveSubFilter('poster');
+      } else {
+        setActiveCategory('all');
+        setActiveSubFilter('all');
+      }
     }
   }, [search]);
 

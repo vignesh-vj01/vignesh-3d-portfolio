@@ -20,6 +20,10 @@ export function Navbar({ onOpenAI }: NavbarProps) {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
+  useEffect(() => {
+    setMobileMenuOpen(false);
+  }, [path]);
+
   const navLinks = [
     { label: 'Home', to: '/' },
     { label: 'Work', to: '/work' },
@@ -48,10 +52,10 @@ export function Navbar({ onOpenAI }: NavbarProps) {
           </span>
           <div className="flex flex-col">
             <span className="font-heading font-bold text-sm tracking-tight text-[#F8FAFC] leading-tight">
-              Vigneshraj
+              {RESUME_INFO.name}
             </span>
             <span className="text-[11px] text-slate-400 font-medium leading-tight">
-              UI/UX · Web · 3D Motion
+              UI/UX &amp; Creative Designer
             </span>
           </div>
         </Link>
@@ -106,8 +110,10 @@ export function Navbar({ onOpenAI }: NavbarProps) {
           </button>
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="p-2 text-slate-100 hover:bg-slate-800 rounded-full transition-colors"
+            className="p-2 text-slate-100 hover:bg-slate-800 rounded-full transition-colors cursor-pointer"
             aria-label="Toggle Navigation Menu"
+            aria-expanded={mobileMenuOpen}
+            aria-controls="mobile-nav-menu"
           >
             {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
           </button>
@@ -115,7 +121,10 @@ export function Navbar({ onOpenAI }: NavbarProps) {
       </div>
 
       {mobileMenuOpen && (
-        <div className="lg:hidden mt-2 max-w-sm mx-auto bg-[#131822]/95 backdrop-blur-xl rounded-2xl p-5 border border-slate-700/60 shadow-2xl flex flex-col gap-2 text-sm">
+        <div
+          id="mobile-nav-menu"
+          className="lg:hidden mt-2 max-w-sm mx-auto bg-[#131822]/95 backdrop-blur-xl rounded-2xl p-5 border border-slate-700/60 shadow-2xl flex flex-col gap-2 text-sm"
+        >
           {navLinks.map((link) => {
             const active = isActive(link.to);
             return (

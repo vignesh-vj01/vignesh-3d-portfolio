@@ -12,10 +12,12 @@ export function Footer() {
             <span className="w-7 h-7 rounded-full bg-[#2563EB] text-white flex items-center justify-center font-heading font-bold text-xs">
               VR
             </span>
-            <span className="font-heading font-bold text-[#F8FAFC] text-base tracking-tight">Vigneshraj</span>
+            <span className="font-heading font-bold text-[#F8FAFC] text-base tracking-tight">
+              {RESUME_INFO.name}
+            </span>
           </Link>
           <p className="text-xs text-slate-400">
-            UI/UX Designer · Web Developer · Graphic & 3D Motion Designer
+            {RESUME_INFO.title} · {RESUME_INFO.specializations}
           </p>
         </div>
 
@@ -47,6 +49,15 @@ export function Footer() {
             <ArrowUpRight className="w-3 h-3" />
           </a>
           <a
+            href={RESUME_INFO.linkedinUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-[#38BDF8] transition-colors inline-flex items-center gap-1"
+          >
+            <span>LinkedIn</span>
+            <ArrowUpRight className="w-3 h-3" />
+          </a>
+          <a
             href={RESUME_INFO.driveVaultUrl}
             target="_blank"
             rel="noopener noreferrer"
@@ -64,7 +75,7 @@ export function Footer() {
             <ArrowUpRight className="w-3 h-3" />
           </a>
           <span className="text-slate-600">·</span>
-          <span className="text-slate-500">© 2026 Vigneshraj</span>
+          <span className="text-slate-500">© 2026 {RESUME_INFO.name}</span>
         </div>
       </div>
     </footer>

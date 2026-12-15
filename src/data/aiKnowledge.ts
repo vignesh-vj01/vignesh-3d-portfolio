@@ -29,9 +29,9 @@ export const VERIFIED_PORTFOLIO_KNOWLEDGE = {
   software: [
     'Figma, Framer & Adobe XD',
     'Adobe Photoshop & Illustrator',
-    'Adobe After Effects & Premiere Pro',
+    'Adobe Premiere Pro & After Effects',
     'Blender 3D & Three.js',
-    'HTML5, CSS3, JavaScript, Angular & React',
+    'HTML, CSS, JavaScript, Angular, React & PHP',
   ],
   experience: EXPERIENCE_DATA,
   education: EDUCATION_DATA,
@@ -63,7 +63,7 @@ export function processAIQuery(query: string): AIResponse {
     q.includes('overview')
   ) {
     return {
-      text: "Vigneshraj is a multidisciplinary **UI/UX, Web, Graphic & 3D Motion Designer** from Avadi, Tamil Nadu, India.\n\nHe holds a **B.Sc in Computer Science (2022)** and combines UI Development (**Rurutek Pvt Ltd**) with UI/UX, Graphic, and 3D Motion Design (**Moren EdTech** + freelance brands like **Vīzmaya Collections, Pricechecker.ai, Smera & SFL Worldwide**).",
+      text: "Vigneshraj S is a **UI/UX & Creative Designer** from Avadi, Tamil Nadu, India specializing in Graphic Design, 3D Motion, Web Development, and Visual Design.\n\nHe holds a **B.Sc in Computer Science (2022)** and works across UI Development (**RURUTEK Pvt Ltd**), UI/UX & Graphic Design (**Moren EdTech**), and current creative/expo/packaging design at **CPF Aqua**.",
       suggestedQuestions: [
         'Show 3D & motion work',
         'Show UI/UX & Figma projects',
@@ -209,9 +209,9 @@ export function processAIQuery(query: string): AIResponse {
     };
   }
 
-  if (q.includes('tool') || q.includes('software') || q.includes('stack') || q.includes('skill')) {
+  if (q.includes('tool') || q.includes('software') || q.includes('stack') || q.includes('skill') || q.includes('php')) {
     return {
-      text: "Vigneshraj's cross-disciplinary stack:\n\n• **UI/UX & Prototyping**: Figma, Framer, Adobe XD, User Research, Wireframing\n• **Graphic & Packaging**: Adobe Photoshop, Illustrator\n• **3D & Motion**: Blender 3D, After Effects, Premiere Pro, Three.js / WebGL\n• **Web Development**: HTML5, CSS3, JavaScript, Angular, React, MongoDB",
+      text: "Vigneshraj's curated skills across 4 disciplines:\n\n• **UI/UX Design**: User Interface Design, User Experience Design, Wireframing, Prototyping, Design Systems, Responsive Design, Figma\n• **Graphic & Visual Design**: Adobe Photoshop, Adobe Illustrator, Branding, Poster Design, Packaging Design, Marketing Creatives, Print Design\n• **Motion & Video**: Adobe Premiere Pro, Video Editing, Motion Graphics, 3D Motion, AI Video Creation, Blender 3D\n• **Web Development**: HTML, CSS, JavaScript, Angular, React, PHP, Responsive Web Development",
       suggestedQuestions: [
         'Show 3D & motion work',
         'Show UI/UX & Figma projects',
@@ -225,12 +225,13 @@ export function processAIQuery(query: string): AIResponse {
     q.includes('education') ||
     q.includes('career') ||
     q.includes('job') ||
+    q.includes('cpf') ||
     q.includes('moren') ||
     q.includes('rurutek') ||
     q.includes('college')
   ) {
     return {
-      text: "**Work Experience:**\n• **UI/UX and Graphic Designer** — *Moren EdTech and Business Solutions Pvt Ltd* (Jan 2025 – Sep 2026)\n• **UI Developer** — *Rurutek Pvt Ltd* (Feb 2023 – Jul 2024)\n\n**Education:**\n• **B.Sc Computer Science (72%)** — Sri Sankara Arts and Science College (2022)\n• **Higher Secondary (54%)** & **SSLC (72%)** — W.T. Masilamani Mudaliyar Hr Sec School",
+      text: "**Work Experience:**\n• **Creative & Visual Designer** — *CPF Aqua* (Present)\n• **UI/UX and Graphic Designer** — *Moren EdTech and Business Solutions Pvt Ltd* (Jan 2025 – Sep 2026)\n• **UI Developer** — *Rurutek Pvt Ltd* (Feb 2023 – Jul 2024)\n\n**Education:**\n• **B.Sc Computer Science (72%)** — Sri Sankara Arts and Science College (2022)\n• **Higher Secondary (54%)** & **SSLC (72%)** — W.T. Masilamani Mudaliyar Hr Sec School",
       action: { type: 'SCROLL_TO', target: 'experience' },
       suggestedQuestions: [
         'Open Google Drive vault',
@@ -252,13 +253,25 @@ export function processAIQuery(query: string): AIResponse {
     };
   }
 
-  if (q.includes('resume') || q.includes('cv') || q.includes('drive') || q.includes('vault')) {
+  if (q.includes('resume') || q.includes('cv')) {
     return {
-      text: "Opening Vigneshraj's official Google Drive portfolio & raw asset vault:",
+      text: "Opening Vigneshraj S's downloadable Resume PDF (`/Vigneshraj-Resume.pdf`).",
       action: { type: 'OPEN_LINK', target: RESUME_INFO.resumeUrl },
       suggestedQuestions: [
-        'Show branding work',
+        'Open Google Drive vault',
         'Show UI/UX & Figma projects',
+        'Contact Vigneshraj',
+      ],
+    };
+  }
+
+  if (q.includes('drive') || q.includes('vault')) {
+    return {
+      text: "Opening Vigneshraj's Google Drive raw design & video asset folder:",
+      action: { type: 'OPEN_LINK', target: RESUME_INFO.driveVaultUrl },
+      suggestedQuestions: [
+        'Download Resume PDF',
+        'Show branding work',
         'Contact Vigneshraj',
       ],
     };

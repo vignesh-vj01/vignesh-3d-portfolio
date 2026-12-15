@@ -14,7 +14,7 @@ import {
 } from 'lucide-react';
 import { HeroSection } from '../components/HeroSection';
 import { ExperienceSection } from '../components/ExperienceSection';
-import { PROJECTS_DATA, Project, RESUME_INFO } from '../data/projectsData';
+import { PROJECTS_DATA, Project, RESUME_INFO, TOTAL_PROJECTS_COUNT } from '../data/projectsData';
 import { Link } from '../context/RouterContext';
 import { ASSETS } from '../data/assetsMap';
 
@@ -24,48 +24,52 @@ interface HomePageProps {
 }
 
 export function HomePage({ onSelectProject, onOpenAI }: HomePageProps) {
+  const countGroup = (group: Project['workGroup']) =>
+    PROJECTS_DATA.filter((p) => p.workGroup === group).length;
+
   const disciplineCards = [
     {
-      title: 'Figma — UI/UX & Prototypes',
+      title: 'Figma / UI/UX',
       description: 'Pricechecker.ai, Creative Designs Works, Feather, Smera, Simple Pizza & Moren EdTech.',
       to: '/work?tab=figma',
-      cta: 'Open Figma Projects (6)',
+      cta: `Explore Figma (${countGroup('figma')})`,
       icon: Figma,
       preview: ASSETS.zakapps.poster1,
     },
     {
-      title: 'Behance — 16 Case Studies',
+      title: 'Behance',
       description: 'AMIGO UX/UI, Thaalai Naturals, Chennai Eats, Tositos, Regency Astra & Meesho Redesign.',
       to: '/work?tab=behance',
-      cta: 'Open Behance Works',
+      cta: `Explore Behance (${countGroup('behance')})`,
       icon: Globe,
       preview: 'https://my-protofolia-vignesh.vercel.app/assets/images/projects/08.jpg',
       fallbackPreview: ASSETS.social.carousel[0],
     },
     {
-      title: 'Web Design & Dev — GitHub & Live',
-      description: 'Blooming Fiesta, Resume Maker, Smart1.cz, VidNest, Obvix AI, Revolyx & Canvas/Unity Games.',
+      title: 'Web Development',
+      description: 'Blooming Fiesta, Resume Maker, Smart1.cz, VidNest, Obvix AI, Revolyx & HTML5/Unity Games.',
       to: '/work?tab=web-dev',
-      cta: 'Open Web & GitHub (8)',
+      cta: `Explore Web & GitHub (${countGroup('old-portfolio')})`,
       icon: Code2,
       preview: 'https://my-protofolia-vignesh.vercel.app/assets/images/projects/03.jpg',
       fallbackPreview: ASSETS.banner.emailSignWithLogo,
     },
     {
-      title: 'Graphic — Posters, Banners & Labels',
+      title: 'Graphic Design',
       description: 'SaaS & social posters, IAM 2026 banners, Lowfare ads, Zel 8"×8" labels & CRE folders.',
       to: '/work?tab=graphic',
-      cta: 'Open Graphic Design (11)',
+      cta: `Explore Graphic Design (${countGroup('graphic')})`,
       icon: Palette,
       preview: ASSETS.vizmaya.moodboard,
     },
     {
-      title: 'Video — 3D, AI, Reels & Ad Cuts',
+      title: 'Video & Motion',
       description: '3D Coffee, Miniature Telugu 49, AI Festival & Tamil 2, SaaS Promo, SFL Reel, Connecto & Sketch.',
       to: '/work?tab=video',
-      cta: 'Explore Categorized Videos (8)',
+      cta: `Explore Video & Motion (${countGroup('video')})`,
       icon: Film,
-      preview: ASSETS.videos.sflReelThumb,
+      preview: ASSETS.posters.coffee,
+      fallbackPreview: ASSETS.videos.sflReelThumb,
     },
   ];
 
@@ -83,14 +87,14 @@ export function HomePage({ onSelectProject, onOpenAI }: HomePageProps) {
           <div>
             <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/25 text-[#38BDF8] text-xs font-semibold w-fit mb-3">
               <Sparkles className="w-3.5 h-3.5" />
-              <span>WORK BY PLATFORM & DISCIPLINE</span>
+              <span>PORTFOLIO DIRECTORY · {TOTAL_PROJECTS_COUNT} PROJECTS</span>
             </div>
             <h2 className="font-heading font-bold text-3xl sm:text-4xl text-[#F8FAFC] tracking-tight">
-              Figma, Behance, Old Portfolio, Graphic & Video
+              Browse Work by Discipline
             </h2>
           </div>
           <p className="text-slate-400 text-sm md:text-base max-w-md">
-            Jump straight into your Figma prototypes, Behance case studies, previous Vercel portfolio apps, Graphic Design (Posters, Banners & Labels), or Motion Videos.
+            Navigate across Figma / UI/UX, Behance branding, Web Development &amp; GitHub builds, Graphic Design, and 3D Motion &amp; Video.
           </p>
         </div>
 
@@ -107,6 +111,8 @@ export function HomePage({ onSelectProject, onOpenAI }: HomePageProps) {
                   <img
                     src={item.preview}
                     alt={item.title}
+                    loading="lazy"
+                    decoding="async"
                     onError={(e) => {
                       if ('fallbackPreview' in item && item.fallbackPreview) {
                         e.currentTarget.src = item.fallbackPreview;
@@ -143,7 +149,7 @@ export function HomePage({ onSelectProject, onOpenAI }: HomePageProps) {
         <div className="glass-panel rounded-3xl p-6 sm:p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
           <div className="space-y-2">
             <span className="text-xs font-semibold uppercase tracking-wider text-[#38BDF8]">
-              Curriculum Vitae · Vigneshraj
+              Curriculum Vitae · {RESUME_INFO.name}
             </span>
             <h3 className="font-heading font-bold text-2xl text-white">
               {RESUME_INFO.title}

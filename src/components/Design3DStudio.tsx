@@ -104,7 +104,10 @@ function DualExhibitFrame3D({ frontSrc, backSrc }: { frontSrc: string; backSrc?:
 
   useFrame((state) => {
     if (!frameRef.current) return;
-    frameRef.current.position.y = Math.sin(state.clock.getElapsedTime() * 1.0) * 0.05;
+    const reduced = typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!reduced) {
+      frameRef.current.position.y = Math.sin(state.clock.getElapsedTime() * 1.0) * 0.04;
+    }
   });
 
   const [w, h] = dims;
@@ -162,9 +165,9 @@ export function Design3DStudio({ onSelectProjectById }: Design3DStudioProps) {
             <Sparkles className="w-3.5 h-3.5" />
             <span>3D PORTFOLIO EXHIBITION</span>
           </div>
-          <h2 className="font-heading font-bold text-3xl sm:text-4xl md:text-5xl text-[#F8FAFC] tracking-tight">
+          <h1 className="font-heading font-bold text-3xl sm:text-4xl md:text-5xl text-[#F8FAFC] tracking-tight">
             Interactive 3D Work Showcase
-          </h2>
+          </h1>
         </div>
 
         <p className="text-slate-400 text-sm md:text-base max-w-md">

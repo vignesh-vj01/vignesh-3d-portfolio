@@ -66,7 +66,7 @@ export function ExperienceSection() {
                   </div>
                 </div>
                 <span className="px-3 py-1 rounded-full bg-[#0B0F17] border border-slate-700/70 text-xs font-medium text-slate-300 w-fit">
-                  Full-Time Role
+                  {exp.statusBadge || 'Full-Time Role'}
                 </span>
               </div>
 

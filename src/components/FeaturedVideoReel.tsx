@@ -7,8 +7,10 @@ interface FeaturedVideoReelProps {
 }
 
 export function FeaturedVideoReel({ onSelectProjectById }: FeaturedVideoReelProps) {
+  const prefersReducedMotion =
+    typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const [activeVideoIdx, setActiveVideoIdx] = useState(0);
-  const [isPlaying, setIsPlaying] = useState(true);
+  const [isPlaying, setIsPlaying] = useState(!prefersReducedMotion);
   const [isMuted, setIsMuted] = useState(true);
   const videoRef = useRef<HTMLVideoElement>(null);
 
@@ -18,6 +20,7 @@ export function FeaturedVideoReel({ onSelectProjectById }: FeaturedVideoReelProp
       title: '3D Cinematic Coffee Animation',
       category: '3D Simulation & Motion',
       src: ASSETS.videos.coffeeAnimation,
+      poster: ASSETS.posters.coffee,
       tag: 'Blender 3D & After Effects',
       desc: 'Photorealistic fluid particle simulation and commercial camera choreography.',
     },
@@ -26,6 +29,7 @@ export function FeaturedVideoReel({ onSelectProjectById }: FeaturedVideoReelProp
       title: '3D Miniature World Commercial',
       category: '3D Design & Diorama',
       src: ASSETS.videos.miniatureTelugu49,
+      poster: ASSETS.posters.miniature,
       tag: '3D Diorama & Lighting',
       desc: 'Stylized 3D miniature world commercial with tilt-shift depth and orbital motion.',
     },
@@ -34,22 +38,25 @@ export function FeaturedVideoReel({ onSelectProjectById }: FeaturedVideoReelProp
       title: 'Enterprise SaaS Product Explainer',
       category: 'Motion Graphics & UI',
       src: ASSETS.videos.saasPromo,
+      poster: ASSETS.posters.saas,
       tag: 'SaaS Motion Video',
-      desc: 'High-impact digital workflow explainer with kinetic typography.',
+      desc: 'Enterprise digital workflow explainer with kinetic typography.',
     },
     {
       id: 'sfl-how-to-ship-reel',
       title: 'SFL Worldwide — Global Shipping Reel',
       category: 'Commercial Social Reel',
       src: ASSETS.videos.sflReel,
+      poster: ASSETS.videos.sflReelThumb,
       tag: 'Reels & Post-Production',
-      desc: 'High-retention social reel breaking down international moving.',
+      desc: 'Vertical social reel explaining international moving & shipping.',
     },
     {
       id: 'ai-3d-commercials',
       title: 'AI 3D Character Consistency Commercial',
       category: 'Generative AI Motion',
       src: ASSETS.videos.ai3DFestival,
+      poster: ASSETS.posters.ai3d,
       tag: 'LoRA & ControlNet 3D',
       desc: 'Seed-locked identity preservation across multi-shot commercial ads.',
     },
@@ -58,14 +65,16 @@ export function FeaturedVideoReel({ onSelectProjectById }: FeaturedVideoReelProp
       title: 'Connecto Mobile App Motion Ad',
       category: 'Performance Video Ad',
       src: ASSETS.videos.datingAppConnecto,
+      poster: ASSETS.posters.connecto,
       tag: 'UI Animation · 9:16 Cut',
-      desc: 'Dynamic mobile UI simulation and high-CTR performance storytelling.',
+      desc: 'Dynamic mobile UI simulation and ad storytelling hooks.',
     },
     {
       id: 'cre-luxury-brochure',
       title: 'CRE Real Estate Print & Video Walkthrough',
       category: 'Editorial Motion',
       src: ASSETS.videos.creVideo,
+      poster: ASSETS.posters.creVideo,
       tag: 'Luxury Collateral Film',
       desc: 'Tactile luxury folder architecture and brochure showcase film.',
     },
@@ -123,7 +132,9 @@ export function FeaturedVideoReel({ onSelectProjectById }: FeaturedVideoReelProp
               <video
                 ref={videoRef}
                 src={current.src}
-                autoPlay
+                poster={current.poster}
+                preload="metadata"
+                autoPlay={!prefersReducedMotion}
                 loop
                 muted={isMuted}
                 playsInline

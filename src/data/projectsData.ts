@@ -147,7 +147,7 @@ export const PROJECTS_DATA: Project[] = [
         tags: ['Figma', 'Design Systems', 'Prototyping', 'UI/UX'],
       },
     ],
-    image: 'https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?auto=format&fit=crop&w=1200&q=80',
+    image: '',
     figmaUrl: 'https://www.figma.com/design/gdoxSiyga9qajiTBPJKmnh/Creative-Designs-works?node-id=0-1&p=f',
     behanceUrl: 'https://www.behance.net/vigneshraj25',
     tags: ['Figma', 'UI/UX Design', 'Design System', 'Framer', 'Prototyping'],
@@ -226,7 +226,7 @@ export const PROJECTS_DATA: Project[] = [
         tags: ['Figma', 'UI/UX', 'Web Design', 'Freelance'],
       },
     ],
-    image: 'https://images.unsplash.com/photo-1545235617-9465d2a55698?auto=format&fit=crop&w=1200&q=80',
+    image: '',
     figmaUrl: 'https://www.figma.com/design/rcGipru3cPGhJDIaTHhqVw/Smera?m=auto&t=3IQQvKgIEJxpmsSa-6',
     tags: ['Figma', 'UI/UX', 'Web Design', 'Freelance', 'Prototyping'],
     highlightStat: 'Interactive Figma UI',
@@ -264,7 +264,7 @@ export const PROJECTS_DATA: Project[] = [
         tags: ['Figma', 'Landing Page', 'Web UI', 'Visual Design'],
       },
     ],
-    image: 'https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1200&q=80',
+    image: '',
     figmaUrl:
       'https://www.figma.com/design/YZqpqzUd8n9jtdE0U8AZ3F/Simple-Pizza-Landing-Page-for-Macbook-Pro-17%22?node-id=0-1&p=f',
     tags: ['Figma', 'Landing Page', 'Web Design', 'UI Design'],
@@ -303,7 +303,7 @@ export const PROJECTS_DATA: Project[] = [
         tags: ['Figma', 'User Research', 'Mobile UI', 'Prototyping'],
       },
     ],
-    image: 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80',
+    image: '',
     figmaUrl: 'https://www.figma.com/design/gdoxSiyga9qajiTBPJKmnh/Creative-Designs-works?node-id=2918-2437',
     driveUrl: 'https://drive.google.com/drive/folders/183HczYbw7Q6Zb4Ch07lrB4U-PlsxUfOx',
     behanceUrl: 'https://www.behance.net/vigneshraj25',
@@ -593,7 +593,7 @@ export const PROJECTS_DATA: Project[] = [
         tags: ['Web Design', 'React', 'Angular', 'Responsive UI'],
       },
     ],
-    image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80',
+    image: '',
     liveUrl: 'https://smart1.cz/',
     githubUrl: 'https://github.com/vignesh-vj01/portfolio_task_site',
     behanceUrl: 'https://www.behance.net/vigneshraj25',
@@ -634,7 +634,7 @@ export const PROJECTS_DATA: Project[] = [
         tags: ['React 19', 'Tailwind v4', 'Supabase', 'GitHub'],
       },
     ],
-    image: 'https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80',
+    image: '',
     githubUrl: 'https://github.com/vignesh-vj01/VidNest',
     liveUrl: 'https://my-protofolia-vignesh.vercel.app/',
     tags: ['GitHub', 'React 19', 'Tailwind CSS v4', 'Supabase', 'Web Dev'],
@@ -675,7 +675,7 @@ export const PROJECTS_DATA: Project[] = [
         tags: ['TensorFlow.js', 'React 19', 'Machine Learning', 'GitHub'],
       },
     ],
-    image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80',
+    image: '',
     githubUrl: 'https://github.com/vignesh-vj01/Obvix',
     tags: ['GitHub', 'TensorFlow.js', 'React 19', 'Computer Vision', 'Web Dev'],
     highlightStat: 'Browser AI · TF.js',
@@ -714,7 +714,7 @@ export const PROJECTS_DATA: Project[] = [
         tags: ['TypeScript', 'Revolyx', 'TheIdea-Decorator', 'GitHub'],
       },
     ],
-    image: 'https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80',
+    image: '',
     githubUrl: 'https://github.com/vignesh-vj01/Revolyx',
     tags: ['GitHub', 'TypeScript', 'Revolyx', 'Web Dev', '33 Repos'],
     highlightStat: 'TypeScript Suite',
@@ -1306,7 +1306,7 @@ export const PROJECTS_DATA: Project[] = [
         mediaSrc: ASSETS.videos.coffeeAnimation,
       },
     ],
-    image: 'https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=1200&q=80',
+    image: ASSETS.posters.coffee,
     driveUrl: 'https://drive.google.com/drive/folders/183HczYbw7Q6Zb4Ch07lrB4U-PlsxUfOx',
     tags: ['3D Animation', 'Coffee_animation.mp4', 'Blender', 'After Effects'],
     featured: true,
@@ -1348,7 +1348,7 @@ export const PROJECTS_DATA: Project[] = [
         mediaSrc: ASSETS.videos.miniatureTelugu49,
       },
     ],
-    image: 'https://images.unsplash.com/photo-1633356122544-f134324a6cee?auto=format&fit=crop&w=1200&q=80',
+    image: ASSETS.posters.miniature,
     driveUrl: 'https://drive.google.com/drive/folders/183HczYbw7Q6Zb4Ch07lrB4U-PlsxUfOx',
     tags: ['3D Design', 'Telugu 49.mp4', 'Miniature Diorama', 'Blender'],
     featured: true,
@@ -1398,7 +1398,7 @@ export const PROJECTS_DATA: Project[] = [
         mediaSrc: ASSETS.videos.aiTamilReplication,
       },
     ],
-    image: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80',
+    image: ASSETS.posters.ai3d,
     tags: ['AI Video', 'Character Consistency', '10 telugu festival ads', 'Tamil Replication 2'],
     highlightStat: '2 AI 3D Cuts',
     date: '2026',
@@ -1426,13 +1426,13 @@ export const PROJECTS_DATA: Project[] = [
     keyOutcomes: [
       'Clip 1: Upgraded Promotions.mp4 (Enterprise SaaS Explainer)',
       'Clip 2: Video 1.mp4 (CRE Print & Collateral Walkthrough)',
-      '+54% demo request conversion rate on SaaS landing integration',
+      'Animated feature walkthrough pairing kinetic typography with clear SaaS UI callouts',
     ],
     screens: [
       {
         title: 'Upgraded Promotions.mp4',
         subtitle: 'Enterprise SaaS Explainer Motion Video',
-        description: 'Kinetic UI walkthrough, timeline transitions, and animated statistics.',
+        description: 'Kinetic UI walkthrough, timeline transitions, and visual feature highlights.',
         previewType: 'video-player',
         tags: ['SaaS Explainer', 'After Effects', 'Upgraded Promotions'],
         mediaSrc: ASSETS.videos.saasPromo,
@@ -1446,7 +1446,7 @@ export const PROJECTS_DATA: Project[] = [
         mediaSrc: ASSETS.videos.creVideo,
       },
     ],
-    image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80',
+    image: ASSETS.posters.saas,
     tags: ['SaaS Explainer', 'Upgraded Promotions.mp4', 'Video 1.mp4', 'After Effects'],
     featured: true,
     highlightStat: '2 SaaS & Brand Cuts',
@@ -1476,7 +1476,7 @@ export const PROJECTS_DATA: Project[] = [
     keyOutcomes: [
       'Clip 1: How to Ship with SFL Worldwide - Reel.mp4',
       'Clip 2: How to Ship with SFL Worldwide.mp4 (Landscape Version)',
-      'Over 85% average watch-through duration on social platforms',
+      'Step-by-step international shipping guide with kinetic captions and brand overlays',
     ],
     screens: [
       {
@@ -1514,17 +1514,17 @@ export const PROJECTS_DATA: Project[] = [
     videoUrl: ASSETS.videos.datingAppConnecto,
     previewType: 'video-player',
     description:
-      'Clips: Connecto 40.mp4, 10_connecto.mp4, 17.mp4 & 19 connecto.mp4 — Multi-variant performance motion ads with live UI overlays and social hooks.',
+      'Clips: Connecto 40.mp4, 10_connecto.mp4, 17.mp4 & 19 connecto.mp4 — Multi-variant mobile app motion ads with UI overlays and storytelling hooks.',
     detailedDescription:
-      'Designed a modular mobile app ad system featuring 4 distinct production cuts testing visual hooks, kinetic typography, and in-app matching UI animations.',
+      'Designed a modular mobile app ad system featuring 4 distinct production cuts exploring visual hooks, kinetic typography, and in-app matching UI animations.',
     problemStatement:
-      'Generic dating app ads suffer from banner blindness and high cost-per-install (CPI).',
+      'Generic app ads suffer from banner blindness and fail to communicate real in-app interactions clearly.',
     solution:
-      'Crafted UGC-paced performance video variations with real-time UI mockups across Connecto 40, 10_connecto, 17, and 19 connecto.',
+      'Crafted UGC-paced motion video variations with UI mockups across Connecto 40, 10_connecto, 17, and 19 connecto.',
     keyOutcomes: [
       '4 Playable Cuts: Connecto 40.mp4, 10_connecto.mp4, 17.mp4, 19 connecto.mp4',
-      '-38% reduction in Cost Per Install (CPI) on paid social',
-      '2.5x higher tap-through rate vs static creatives',
+      'Built vertical 9:16 cuts tailored for mobile social feeds',
+      'Combined UI overlays, typographic hooks, and live-action storytelling',
     ],
     screens: [
       {
@@ -1538,9 +1538,9 @@ export const PROJECTS_DATA: Project[] = [
       {
         title: '10_connecto.mp4',
         subtitle: 'Connecto Variant 10',
-        description: 'Fast-paced conversion hook and profile card animation.',
+        description: 'Paced hook cut and profile card motion.',
         previewType: 'video-player',
-        tags: ['10_connecto', 'App Promo', 'Performance Video'],
+        tags: ['10_connecto', 'App Promo', 'Motion Video'],
         mediaSrc: ASSETS.videos.datingApp10,
       },
       {
@@ -1556,12 +1556,12 @@ export const PROJECTS_DATA: Project[] = [
         subtitle: 'Connecto Variant 19',
         description: 'Call-to-action swipe interaction ad cut.',
         previewType: 'video-player',
-        tags: ['19 connecto', 'Performance Ads', 'Motion Video'],
+        tags: ['19 connecto', 'App Ads', 'Motion Video'],
         mediaSrc: ASSETS.videos.datingApp19,
       },
     ],
-    image: 'https://images.unsplash.com/photo-1516251193007-45ef944ab0c6?auto=format&fit=crop&w=1200&q=80',
-    tags: ['Connecto 40', '10_connecto', '17.mp4', '19 connecto', 'Performance Ads'],
+    image: ASSETS.posters.connecto,
+    tags: ['Connecto 40', '10_connecto', '17.mp4', '19 connecto', 'Motion Ads'],
     highlightStat: '4 Connecto Cuts',
     date: '2025',
   },
@@ -1608,7 +1608,7 @@ export const PROJECTS_DATA: Project[] = [
         mediaSrc: ASSETS.videos.realisticAdTalk,
       },
     ],
-    image: 'https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=1200&q=80',
+    image: ASSETS.posters.arivu,
     tags: ['Arivu_3_Avi.mp4', 'TAlk.mp4', 'Realistic Ads', 'Video Editing'],
     highlightStat: '2 Ad Spot Cuts',
     date: '2025',
@@ -1664,12 +1664,14 @@ export const PROJECTS_DATA: Project[] = [
         mediaSrc: ASSETS.videos.stockImagesTelugu,
       },
     ],
-    image: 'https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=1200&q=80',
+    image: ASSETS.posters.illustration,
     tags: ['2D Illustration', 'Sketch Motion', 'Stock Video', 'Tamil 2', 'Tamil Replication 18', 'TELUGU 12 FACEBOOK'],
     highlightStat: '3 Style Cuts',
     date: '2025 – 2026',
   },
 ];
+
+export const TOTAL_PROJECTS_COUNT = PROJECTS_DATA.length;
 
 export interface Certificate {
   title: string;
@@ -1696,32 +1698,40 @@ export const CERTIFICATES_DATA: Certificate[] = [
 ];
 
 export const SKILL_CATEGORIES = {
-  uxDesign: [
-    'User Research & Flows',
+  uiUxDesign: [
+    'User Interface Design',
+    'User Experience Design',
     'Wireframing',
     'Prototyping',
-    'Usability Testing',
-    'Responsive Web Design',
-    'Mobile App Design',
-    'Visual Design',
-    'Interaction Design',
+    'Design Systems',
+    'Responsive Design',
+    'Figma',
   ],
-  toolsAndCode: [
-    'Figma & Framer & Adobe XD',
-    'Photoshop & Illustrator',
-    'HTML5 & CSS3 & JavaScript',
+  graphicVisualDesign: [
+    'Adobe Photoshop',
+    'Adobe Illustrator',
+    'Branding',
+    'Poster Design',
+    'Packaging Design',
+    'Marketing Creatives',
+    'Print Design',
+  ],
+  motionVideo: [
+    'Adobe Premiere Pro',
+    'Video Editing',
+    'Motion Graphics',
+    '3D Motion',
+    'AI Video Creation',
+    'Blender 3D',
+  ],
+  webDevelopment: [
+    'HTML',
+    'CSS',
+    'JavaScript',
     'Angular',
-    'React & Three.js',
-    'MongoDB & Web Dev',
-  ],
-  creativeMedia: [
-    '3D Motion Design',
-    'After Effects & Premiere Pro',
-    'Blender 3D Simulation',
-    'Posters, Banners & Print Labels',
-    'Brand Identity & Logo Systems',
-    'AI Video & Character Consistency',
-    'Editorial Brochures & Keynotes',
+    'React',
+    'PHP',
+    'Responsive Web Development',
   ],
   softSkills: ['Design Thinking', 'Problem Solving', 'Attention to Detail'],
   languages: [
@@ -1731,23 +1741,25 @@ export const SKILL_CATEGORIES = {
 };
 
 export const VIGNESH_SKILLS = [
-  { name: 'Figma, Framer & Adobe XD', level: 96, category: 'UI/UX' },
-  { name: 'User Research & Prototyping', level: 94, category: 'UI/UX' },
-  { name: 'Photoshop & Illustrator', level: 95, category: 'Graphic' },
-  { name: '3D Motion & After Effects', level: 92, category: 'Motion' },
-  { name: 'Blender 3D & Video Editing', level: 90, category: 'Motion' },
-  { name: 'HTML5, CSS3 & JavaScript', level: 91, category: 'Web' },
-  { name: 'React & Angular', level: 88, category: 'Web' },
-  { name: 'Posters, Banners & Print Labels', level: 94, category: 'Graphic' },
+  { name: 'Figma & UI/UX Prototyping', category: 'UI/UX', detail: 'Wireframes, Flows & Systems' },
+  { name: 'User Research & Responsive UI', category: 'UI/UX', detail: 'Mobile & Desktop Interfaces' },
+  { name: 'Adobe Photoshop & Illustrator', category: 'Graphic', detail: 'Branding, Posters & Packaging' },
+  { name: 'Print & Exhibition Collaterals', category: 'Graphic', detail: 'Banners, Brochures & Labels' },
+  { name: 'Adobe Premiere Pro & Motion Graphics', category: 'Motion', detail: 'Explainers & Social Reels' },
+  { name: 'Blender 3D & AI Video Creation', category: 'Motion', detail: '3D Motion & Character Ads' },
+  { name: 'HTML, CSS & JavaScript', category: 'Web', detail: 'Responsive Frontend Systems' },
+  { name: 'Angular, React & PHP', category: 'Web', detail: 'Web Apps & UI Components' },
 ];
 
 export const RESUME_INFO = {
-  name: 'Vigneshraj',
-  title: 'UI/UX, Web, Graphic & 3D Motion Designer',
-  subtitle: 'UI/UX Design • Web Development • Graphic Design • 3D Motion',
+  name: 'Vigneshraj S',
+  title: 'UI/UX & Creative Designer',
+  specializations: 'Graphic Design | 3D Motion | Web Development | Visual Design',
+  subtitle: 'Graphic Design | 3D Motion | Web Development | Visual Design',
   location: 'Avadi, Tamil Nadu, India',
   email: 'vigneshrajs3011@gmail.com',
   phone: '+91 7708659288',
+  siteUrl: 'https://vignesh-3d-portfolio.vercel.app',
   resumeUrl: '/Vigneshraj-Resume.pdf',
   driveVaultUrl: 'https://drive.google.com/drive/folders/183HczYbw7Q6Zb4Ch07lrB4U-PlsxUfOx',
   behanceUrl: 'https://www.behance.net/vigneshraj25',
@@ -1765,41 +1777,56 @@ export const RESUME_INFO = {
   figmaFeatherUrl:
     'https://www.figma.com/proto/R4LX3PhoX0fNAoconkpX7m/Feather?node-id=255-6&t=Yz5f8cnkR5jTrXiY-1',
   profileSummary:
-    'UI/UX, Web, Graphic & 3D Motion Designer with hands-on experience designing modern web and mobile applications, scalable Figma design systems, posters, banners, print labels, commercial 3D motion videos, and responsive front-end interfaces.',
+    'Multidisciplinary designer with professional experience in UI/UX design, graphic design, digital branding, visual communication, web development and motion content creation.',
 };
 
 export interface ExperienceItem {
   period: string;
   role: string;
   company: string;
+  statusBadge?: string;
   highlights: string[];
   skills: string[];
 }
 
 export const EXPERIENCE_DATA: ExperienceItem[] = [
   {
+    period: 'Present',
+    role: 'Creative & Visual Designer',
+    company: 'CPF Aqua',
+    statusBadge: 'Current Position',
+    highlights: [
+      'Designing exhibition and event visual materials, banners, and promotional graphics for trade expos and company events.',
+      'Producing brand packaging artwork, print-ready calendar layouts, and promotional collateral.',
+      'Creating expo running motion videos and presentation graphics for sales meetings.',
+    ],
+    skills: ['Graphic Design', 'Packaging Design', 'Print Production', 'Expo Visuals', 'Motion Video'],
+  },
+  {
     period: 'Jan 2025 – Sep 2026',
     role: 'UI/UX and Graphic Designer',
     company: 'Moren EdTech and Business Solutions Pvt Ltd',
+    statusBadge: 'Full-Time Role',
     highlights: [
       'End-to-End Design: Led the UI design for web and mobile applications, focusing on intuitive navigation and brand consistency.',
       'Prototyping: Developed high-fidelity interactive prototypes in Figma, reducing development friction by providing clear interaction specs.',
-      'Responsive Systems: Built and maintained a scalable design system that ensured pixel-perfect layouts across all device sizes.',
-      'Marketing Impact: Crafted high-conversion marketing creatives and landing pages to support business growth.',
+      'Responsive Systems: Built and maintained a scalable design system that ensured consistent layouts across device sizes.',
+      'Marketing Creatives: Crafted marketing visuals and landing pages to support digital campaigns.',
     ],
-    skills: ['Figma', 'UI/UX Design', 'Prototyping', 'Design Systems', 'Photoshop', 'Illustrator', '3D Motion'],
+    skills: ['Figma', 'UI/UX Design', 'Prototyping', 'Design Systems', 'Photoshop', 'Illustrator', 'Motion'],
   },
   {
     period: 'Feb 2023 – Jul 2024',
     role: 'UI Developer',
     company: 'Rurutek Pvt Ltd',
+    statusBadge: 'Full-Time Role',
     highlights: [
       'Developed responsive UI components using HTML, CSS, and JavaScript.',
       'Collaborated with UI/UX designers to translate design prototypes into functional interfaces.',
       'Improved website performance and cross-browser compatibility.',
       'Ensured responsive layouts across desktop, tablet, and mobile devices.',
     ],
-    skills: ['HTML5', 'CSS3', 'JavaScript', 'React', 'Angular', 'Responsive Web Design'],
+    skills: ['HTML', 'CSS', 'JavaScript', 'React', 'Angular', 'Responsive Web Development'],
   },
 ];
 

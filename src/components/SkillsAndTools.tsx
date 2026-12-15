@@ -1,40 +1,48 @@
-import React from 'react';
-import { Film, Code2, Sparkles } from 'lucide-react';
-import { FloatingSkills3D } from './canvas/FloatingSkills3D';
+import React, { Suspense, lazy } from 'react';
+import { Film, Code2, Sparkles, Palette } from 'lucide-react';
 import { SKILL_CATEGORIES } from '../data/projectsData';
+
+const FloatingSkills3D = lazy(() =>
+  import('./canvas/FloatingSkills3D').then((m) => ({ default: m.FloatingSkills3D }))
+);
 
 export function SkillsAndTools() {
   const skillCategories = [
     {
       title: 'UI/UX DESIGN',
       icon: Sparkles,
-      description: 'Research-backed interfaces & scalable systems',
-      skills: SKILL_CATEGORIES.uxDesign,
+      description: 'User-centered interfaces, wireframes & design systems',
+      skills: SKILL_CATEGORIES.uiUxDesign,
     },
     {
-      title: 'UX TOOLS & CODE',
-      icon: Code2,
-      description: 'Prototyping tools & frontend engineering',
-      skills: SKILL_CATEGORIES.toolsAndCode,
+      title: 'GRAPHIC & VISUAL DESIGN',
+      icon: Palette,
+      description: 'Brand identity, packaging, posters & print creatives',
+      skills: SKILL_CATEGORIES.graphicVisualDesign,
     },
     {
-      title: '3D MOTION & GRAPHICS',
+      title: 'MOTION & VIDEO',
       icon: Film,
-      description: 'Commercial video, 3D & print design',
-      skills: SKILL_CATEGORIES.creativeMedia,
+      description: 'Video editing, kinetic graphics, 3D & AI motion',
+      skills: SKILL_CATEGORIES.motionVideo,
+    },
+    {
+      title: 'WEB DEVELOPMENT',
+      icon: Code2,
+      description: 'Responsive frontend engineering & web stacks',
+      skills: SKILL_CATEGORIES.webDevelopment,
     },
   ];
 
   const tools = [
     { name: 'Figma & Framer', role: 'UI/UX & Interactive Prototypes' },
-    { name: 'Adobe XD', role: 'Product Wireframes & Specs' },
-    { name: 'Photoshop', role: 'Digital Art & Campaigns' },
-    { name: 'Illustrator', role: 'Vector Logos & Print' },
-    { name: 'After Effects', role: '3D Motion & Kinetic Type' },
-    { name: 'Premiere Pro', role: 'Commercial Video Editing' },
-    { name: 'Blender 3D', role: '3D Modeling & Fluid Sim' },
-    { name: 'React & Angular', role: 'Frontend UI Engineering' },
-    { name: 'HTML5 / CSS3 / JS', role: 'Responsive Web Systems' },
+    { name: 'Adobe Photoshop', role: 'Visual Design & Campaigns' },
+    { name: 'Adobe Illustrator', role: 'Vector Branding & Packaging' },
+    { name: 'Adobe Premiere Pro', role: 'Commercial Video Editing' },
+    { name: 'After Effects & Blender 3D', role: 'Motion Graphics & 3D Motion' },
+    { name: 'HTML5, CSS3 & JavaScript', role: 'Responsive Web UI' },
+    { name: 'Angular & React', role: 'Frontend Web Applications' },
+    { name: 'PHP & Responsive Web', role: 'Server & Multi-Device Builds' },
   ];
 
   return (
@@ -42,24 +50,26 @@ export function SkillsAndTools() {
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
         <div>
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/25 text-[#38BDF8] text-xs font-semibold w-fit mb-3">
-            <span>SKILLS & TOOLSTACK</span>
+            <span>SKILLS &amp; TOOLSTACK</span>
           </div>
           <h2 className="font-heading font-bold text-3xl sm:text-4xl md:text-5xl text-[#F8FAFC] tracking-tight">
-            Disciplines, Tools & Code
+            Core Disciplines &amp; Tools
           </h2>
         </div>
         <p className="text-slate-400 text-sm md:text-base max-w-md">
-          Combining Figma & Adobe Creative Suite mastery with 3D motion production and frontend engineering in React, Angular, and HTML5/CSS3/JS.
+          Combining UI/UX architecture and visual brand design with video editing, 3D motion production, and responsive web development.
         </p>
       </div>
 
-      <FloatingSkills3D />
+      <Suspense fallback={null}>
+        <FloatingSkills3D />
+      </Suspense>
 
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
         {skillCategories.map((cat, idx) => {
           const Icon = cat.icon;
           return (
-            <div key={idx} className="studio-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between gap-6">
+            <div key={idx} className="studio-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between gap-5">
               <div>
                 <div className="flex items-center justify-between mb-3">
                   <span className="text-xs font-bold tracking-wider text-[#38BDF8] font-heading">
@@ -69,7 +79,7 @@ export function SkillsAndTools() {
                     <Icon className="w-4 h-4" />
                   </div>
                 </div>
-                <p className="text-xs text-slate-400 mb-4">{cat.description}</p>
+                <p className="text-xs sm:text-sm text-slate-400 mb-4">{cat.description}</p>
                 <div className="flex flex-wrap gap-2">
                   {cat.skills.map((skill, sIdx) => (
                     <span
@@ -81,10 +91,6 @@ export function SkillsAndTools() {
                   ))}
                 </div>
               </div>
-              <div className="pt-3 border-t border-slate-800 text-[11px] text-slate-400 flex items-center justify-between">
-                <span>Production Proven</span>
-                <span className="text-[#38BDF8] font-medium">Verified</span>
-              </div>
             </div>
           );
         })}
@@ -94,7 +100,7 @@ export function SkillsAndTools() {
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div>
             <span className="text-xs font-bold tracking-wider text-[#38BDF8] uppercase block mb-1">
-              Software & Engineering Suite
+              Software &amp; Engineering Suite
             </span>
             <h3 className="font-heading font-bold text-2xl text-[#F8FAFC]">Tools I Work With</h3>
           </div>
@@ -112,7 +118,7 @@ export function SkillsAndTools() {
           </div>
         </div>
 
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4">
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4">
           {tools.map((tool, idx) => (
             <div
               key={idx}

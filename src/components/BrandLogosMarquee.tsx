@@ -72,12 +72,14 @@ export function BrandLogosMarquee() {
                 <img
                   src={client.thumbnail}
                   alt={client.name}
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-contain rounded-lg transition-transform duration-500 group-hover:scale-[1.03]"
                 />
 
                 {client.logo && (
                   <div className="absolute top-3 left-3 bg-white/95 backdrop-blur-md px-2.5 py-1.5 rounded-xl border border-slate-200 shadow-md flex items-center justify-center max-h-9">
-                    <img src={client.logo} alt="" className="max-h-6 max-w-[96px] object-contain" />
+                    <img src={client.logo} alt="" loading="lazy" decoding="async" className="max-h-6 max-w-[96px] object-contain" />
                   </div>
                 )}
               </div>

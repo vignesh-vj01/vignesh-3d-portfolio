@@ -41,19 +41,19 @@ export function AboutSection() {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
         <div className="lg:col-span-5 flex flex-col gap-6">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/25 text-[#38BDF8] text-xs font-semibold w-fit">
-            <span>ABOUT VIGNESHRAJ</span>
+            <span>ABOUT VIGNESHRAJ S</span>
           </div>
 
-          <h2 className="font-heading font-bold text-3xl sm:text-4xl text-[#F8FAFC] leading-tight tracking-tight">
-            Bridging UI/UX craft, frontend code, and 3D motion storytelling.
-          </h2>
+          <h1 className="font-heading font-bold text-3xl sm:text-4xl lg:text-[2.6rem] text-[#F8FAFC] leading-tight tracking-tight">
+            UI/UX Designer, Creative Designer, Graphic Designer &amp; 3D Motion Artist
+          </h1>
 
           <div className="space-y-4 text-slate-300 text-base leading-relaxed font-normal">
             <p>
-              With a <strong className="text-white font-semibold">B.Sc in Computer Science</strong> and hands-on industry experience across both <strong className="text-white font-semibold">UI Development</strong> and <strong className="text-white font-semibold">UI/UX & Graphic Design</strong>, I design digital products that feel refined and ship cleanly.
+              Multidisciplinary designer with professional experience in <strong className="text-white font-semibold">UI/UX design, graphic design, digital branding, visual communication, web development and motion content creation</strong>.
             </p>
             <p>
-              From interactive Figma prototypes and React/Angular interfaces to 3D product sculptures, luxury brand identities, and commercial 3D animations — every pixel and keyframe is built for clarity and impact.
+              Backed by a <strong className="text-white font-semibold">B.Sc in Computer Science</strong> and hands-on roles across <strong className="text-white font-semibold">CPF Aqua</strong>, <strong className="text-white font-semibold">Moren EdTech</strong>, and <strong className="text-white font-semibold">RURUTEK Pvt Ltd</strong>, I connect thoughtful visual systems with functional code and motion storytelling.
             </p>
           </div>
 

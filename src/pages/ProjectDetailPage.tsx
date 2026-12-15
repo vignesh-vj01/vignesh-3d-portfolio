@@ -239,6 +239,8 @@ export function ProjectDetailPage({ projectId }: ProjectDetailPageProps) {
             <img
               src={images[activeImageIdx]}
               alt={`${project.title} visual ${activeImageIdx + 1}`}
+              loading="lazy"
+              decoding="async"
               className="w-full max-h-[440px] object-contain rounded-lg"
             />
 
@@ -274,7 +276,7 @@ export function ProjectDetailPage({ projectId }: ProjectDetailPageProps) {
                       : 'border-slate-700 opacity-60 hover:opacity-100'
                   }`}
                 >
-                  <img src={img} alt="thumb" className="w-full h-full object-contain" />
+                  <img src={img} alt={`${project.title} thumbnail ${idx + 1}`} loading="lazy" decoding="async" className="w-full h-full object-contain" />
                 </button>
               ))}
             </div>

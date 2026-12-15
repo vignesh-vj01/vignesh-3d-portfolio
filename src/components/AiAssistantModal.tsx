@@ -1,5 +1,5 @@
 import React, { useState, useRef, useEffect } from 'react';
-import { Bot, Send, X, ArrowUpRight } from 'lucide-react';
+import { Bot, Send, X, ArrowUpRight, Layers } from 'lucide-react';
 import { processAIQuery, AIResponse } from '../data/aiKnowledge';
 import { Project } from '../data/projectsData';
 import { useRouter } from '../context/RouterContext';
@@ -84,8 +84,8 @@ export function AiAssistantModal({
           onFilterCategory(aiRes.action.target);
         } else if (aiRes.action.type === 'OPEN_LINK') {
           try {
-            const parsed = new URL(aiRes.action.target);
-            if (parsed.protocol === 'https:') {
+            const parsed = new URL(aiRes.action.target, window.location.origin);
+            if (parsed.protocol === 'https:' || parsed.origin === window.location.origin) {
               window.open(parsed.toString(), '_blank', 'noopener,noreferrer');
             }
           } catch {
@@ -166,8 +166,12 @@ export function AiAssistantModal({
                         className="group bg-[#131822] hover:bg-slate-800/80 p-3 rounded-xl border border-slate-800 hover:border-[#38BDF8]/50 flex items-center justify-between gap-3 cursor-pointer transition-all"
                       >
                         <div className="flex items-center gap-3 overflow-hidden">
-                          <div className="w-10 h-10 rounded-lg overflow-hidden bg-[#090D16] shrink-0 border border-slate-800">
-                            <img src={p.image} alt={p.title} className="w-full h-full object-cover" />
+                          <div className="w-10 h-10 rounded-lg overflow-hidden bg-[#090D16] shrink-0 border border-slate-800 flex items-center justify-center">
+                            {p.image ? (
+                              <img src={p.image} alt={p.title} className="w-full h-full object-cover" />
+                            ) : (
+                              <Layers className="w-4 h-4 text-[#38BDF8]" />
+                            )}
                           </div>
                           <div className="truncate">
                             <span className="text-[10px] uppercase font-semibold text-[#38BDF8] block">
