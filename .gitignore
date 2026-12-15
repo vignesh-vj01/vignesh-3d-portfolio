@@ -1,0 +1,29 @@
+node_modules/
+dist/
+dist-ssr/
+*.local
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+
+# Keep heavy design source files and original backups out of Git
+originals-backup/
+*.psd
+*.eps
+src/assets/CRE Brochure/
+
+# Unimported duplicate/outtake video files in src/assets
+src/assets/Videos projects/2D Illustration/Tamil Replication 3.mp4
+src/assets/Videos projects/Realastic Add/Telugu 11 replications.mp4
+src/assets/Videos projects/Realastic Add/Telugu 47 Expansion .mp4
+src/assets/Videos projects/Realastic Dating App/24.mp4
+src/assets/Videos projects/Realastic Dating App/27.mp4
+src/assets/Videos projects/Realastic Dating App/29.mp4
+src/assets/Videos projects/Realastic Dating App/67 (1).mp4
+src/assets/Videos projects/Realastic Dating App/connecto 43.mp4
+src/assets/Videos projects/Realastic Dating App/Connecto Telugu 45.mp4
+src/assets/Videos projects/Realastic Dating App/Telugu Sample.mp4
+src/assets/Videos projects/Stock Images/Tamil Replication 20.mp4
