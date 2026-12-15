@@ -80,39 +80,72 @@ export const PROJECTS_DATA: Project[] = [
     categoryLabel: 'Figma · UI/UX',
     role: 'UI/UX & Product Designer',
     client: 'ZakApps / Pricechecker.ai',
-    mediaType: 'gallery',
-    image: ASSETS.zakapps.poster1,
-    galleryImages: ASSETS.zakapps.allAssets,
-    previewType: 'dashboard',
+    mediaType: 'interactive',
+    image: '',
+    previewType: 'component-kit',
     description:
-      'AI-powered competitor price monitoring UX assessment, analytics dashboard design, and conversion-focused dark/light product creatives in Figma.',
+      'Six-screen SaaS UX/UI assessment in Figma covering competitor pricing dashboards, product detail views, analytics, alerts & watchlist, reports, and catalog workflows.',
     detailedDescription:
-      'Designed the Pricechecker.ai product pricing intelligence interface and companion ZakApps marketing launch assets. Focused on scannable competitor price-trend charts, 99.8% AI product match telemetry, and stock-alert badges.',
+      'Designed the Pricechecker.ai product pricing intelligence web application in Figma across six structured SaaS screens: Pricechecker.ai overview, 02 Product Detail, 03 Competitor Analysis, 04 Alerts & Watchlist, 05 Reports & Analytics, and 06 Product Catalog. Promotional product launch posters for ZakApps are showcased separately in Graphic Design.',
     problemStatement:
-      'Retail merchandisers needed instant clarity into competitor price movements and SKU match confidence without wading through raw spreadsheets.',
+      'Retail merchandisers needed instant clarity into competitor price movements, SKU catalog coverage, and watchlist alerts without wading through raw spreadsheets.',
     solution:
-      'Created a crisp high-contrast comparison UI with real-time price-line charts, confidence rings, and stock-status pills in Figma.',
+      'Created a six-screen high-contrast SaaS interface in Figma spanning product comparison views, competitor analysis tables, watchlist alert triggers, and analytics reporting.',
     keyOutcomes: [
-      'Complete Figma UX assessment & interactive pricing dashboard prototype',
-      '99.8% AI match accuracy data-viz storytelling across product cards',
-      'Dark & light UI variants tailored for enterprise SaaS clarity',
+      'Structured 6-screen Figma SaaS assessment (Overview, Detail, Competitor Analysis, Alerts, Reports, Catalog)',
+      'Clear tabular hierarchy and interactive alert/watchlist workflows for pricing teams',
+      'Direct inspectable Figma file link available on this case study',
     ],
     screens: [
       {
-        title: 'Competitor Price Intelligence UI',
-        subtitle: 'Figma SaaS Product Assessment',
-        description: 'Live price comparison chart, AI matching card, and SKU stock tracker.',
+        title: 'Pricechecker.ai Overview',
+        subtitle: '01 Core Dashboard',
+        description: 'Primary pricing intelligence workspace and KPI comparison entry.',
         previewType: 'dashboard',
-        tags: ['Figma', 'UI/UX', 'SaaS Analytics', 'Product Design'],
-        mediaSrc: ASSETS.zakapps.poster1,
+        tags: ['Figma', 'SaaS UX', 'Dashboard'],
+      },
+      {
+        title: '02 Product Detail',
+        subtitle: 'SKU Breakdown & Price History',
+        description: 'Detailed item pricing comparison and merchant match view.',
+        previewType: 'dashboard',
+        tags: ['Figma', 'SKU View'],
+      },
+      {
+        title: '03 Competitor Analysis',
+        subtitle: 'Cross-Merchant Benchmarking',
+        description: 'Side-by-side competitor price spread and positioning table.',
+        previewType: 'dashboard',
+        tags: ['Figma', 'Analytics'],
+      },
+      {
+        title: '04 Alerts & Watchlist',
+        subtitle: 'Price Movement Triggers',
+        description: 'Configurable threshold alerts and tracked SKU watchlists.',
+        previewType: 'component-kit',
+        tags: ['Figma', 'Workflow'],
+      },
+      {
+        title: '05 Reports & Analytics',
+        subtitle: 'Margin & Trend Reporting',
+        description: 'Exportable pricing intelligence reports and market summaries.',
+        previewType: 'dashboard',
+        tags: ['Figma', 'Reporting'],
+      },
+      {
+        title: '06 Product Catalog',
+        subtitle: 'Inventory & SKU Directory',
+        description: 'Filterable catalog view linking monitored SKUs across marketplaces.',
+        previewType: 'component-kit',
+        tags: ['Figma', 'Catalog UI'],
       },
     ],
     figmaUrl:
       'https://www.figma.com/design/udN7K07XBZKI2Rw4gOu0CI/Pricechecker.ai-%E2%80%93-Product-Pricing-Intelligence-Assessment',
     driveUrl: 'https://drive.google.com/drive/folders/183HczYbw7Q6Zb4Ch07lrB4U-PlsxUfOx',
-    tags: ['Figma', 'UI/UX Design', 'SaaS Dashboard', 'Pricechecker.ai', 'Data Viz'],
+    tags: ['Figma', 'UI/UX Design', 'SaaS Dashboard', 'Pricechecker.ai', '6 Screens'],
     featured: true,
-    highlightStat: 'Figma SaaS UX',
+    highlightStat: '6 Figma Screens',
     date: '2026',
   },
   {
@@ -766,7 +799,7 @@ export const PROJECTS_DATA: Project[] = [
   },
   {
     id: 'old-portfolio-match3-unity',
-    title: 'Match 3 Unity Game & Ninja Fighting (Live Web Builds)',
+    title: 'Match 3 Unity Game — Puzzle Web Build',
     workGroup: 'old-portfolio',
     webSubType: 'games-ts',
     category: 'web-dev',
@@ -776,17 +809,16 @@ export const PROJECTS_DATA: Project[] = [
     mediaType: 'interactive',
     previewType: 'dashboard',
     description:
-      'Unity Match-3 puzzle game (ems-bice-rho.vercel.app) and Ninja Fighting web build (ninjafightingame.netlify.app) with open-source GitHub templates.',
+      'Unity Match-3 puzzle game web build deployed on Vercel (ems-bice-rho.vercel.app) alongside open-source Unity template code on GitHub.',
     detailedDescription:
-      'Interactive puzzle and fighting game builds linked from Vigneshraj’s Vercel portfolio alongside Match-3-Unity-Game-Template and ninja-fighting-game on GitHub.',
+      'Interactive Match-3 tile puzzle game linked from Vigneshraj’s Vercel portfolio and backed by the Match-3-Unity-Game-Template repository on GitHub.',
     problemStatement:
-      'Demonstrating interactive game logic across both Unity C# WebGL exports and vanilla JavaScript Canvas.',
+      'Demonstrating deterministic grid matching, score multipliers, and responsive WebGL puzzle play in browser builds.',
     solution:
-      'Built puzzle grid matching, score multipliers, and level progressions deployed directly to Vercel and Netlify.',
+      'Built modular puzzle board state management, cascading swaps, and level progression deployed directly to Vercel.',
     keyOutcomes: [
       'Live Match 3 Web Build: ems-bice-rho.vercel.app',
-      'Live Ninja Fighting Build: ninjafightingame.netlify.app',
-      'GitHub repos: Match-3-Unity-Game-Template & ninja-fighting-game',
+      'Open-source GitHub repository: Match-3-Unity-Game-Template',
     ],
     screens: [
       {
@@ -801,7 +833,7 @@ export const PROJECTS_DATA: Project[] = [
     liveUrl: 'https://ems-bice-rho.vercel.app/',
     githubUrl: 'https://github.com/vignesh-vj01/Match-3-Unity-Game-Template',
     tags: ['Unity', 'Puzzle Game', 'Vercel', 'GitHub'],
-    highlightStat: 'Unity + Netlify',
+    highlightStat: 'Unity + Vercel',
     date: '2023 – 2025',
   },
 

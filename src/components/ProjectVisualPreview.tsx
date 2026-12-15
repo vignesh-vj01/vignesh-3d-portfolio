@@ -162,7 +162,7 @@ export function ProjectVisualPreview({ project, type, title, className = '' }: P
           </span>
         </div>
 
-        <div className="p-5 flex-1 flex flex-col justify-center gap-3">
+        <div className="p-4 sm:p-5 flex-1 flex flex-col justify-center gap-2.5">
           <div className="space-y-1">
             <span className="text-[10px] font-semibold uppercase tracking-wider text-slate-400 block">
               {project?.client || project?.role}
@@ -172,16 +172,29 @@ export function ProjectVisualPreview({ project, type, title, className = '' }: P
             </p>
           </div>
 
-          <div className="flex flex-wrap gap-1.5 pt-1">
-            {(project?.tags || []).slice(0, 4).map((tag) => (
-              <span
-                key={tag}
-                className="px-2.5 py-0.5 rounded-full bg-[#0B0F17] border border-slate-700/70 text-[10px] font-medium text-slate-300"
-              >
-                {tag}
-              </span>
-            ))}
-          </div>
+          {project?.screens && project.screens.length > 1 ? (
+            <div className="grid grid-cols-2 gap-1.5 pt-1">
+              {project.screens.slice(0, 4).map((screen) => (
+                <div
+                  key={screen.title}
+                  className="px-2 py-1 rounded-lg bg-[#0B0F17] border border-slate-700/70 text-[10px] font-medium text-slate-200 truncate"
+                >
+                  {screen.title}
+                </div>
+              ))}
+            </div>
+          ) : (
+            <div className="flex flex-wrap gap-1.5 pt-1">
+              {(project?.tags || []).slice(0, 4).map((tag) => (
+                <span
+                  key={tag}
+                  className="px-2.5 py-0.5 rounded-full bg-[#0B0F17] border border-slate-700/70 text-[10px] font-medium text-slate-300"
+                >
+                  {tag}
+                </span>
+              ))}
+            </div>
+          )}
         </div>
       </div>
     </div>

@@ -17,15 +17,6 @@ interface PortfolioExhibit {
 
 const EXHIBITS: PortfolioExhibit[] = [
   {
-    id: 'pricechecker',
-    projectId: 'pricechecker-ai-zakapps',
-    label: 'Pricechecker.ai UI',
-    category: 'Figma · UI/UX & SaaS',
-    description: 'AI-powered retail price comparison interface (Dark front / Light back).',
-    frontSrc: ASSETS.zakapps.poster1,
-    backSrc: ASSETS.zakapps.poster2,
-  },
-  {
     id: 'vizmaya',
     projectId: 'vizmaya-collections-branding',
     label: 'Vīzmaya Brand DNA',
@@ -50,6 +41,15 @@ const EXHIBITS: PortfolioExhibit[] = [
     description: 'Die-cut folder layout (Front) & physical printed fold view (Back).',
     frontSrc: ASSETS.cre.folderDesign,
     backSrc: ASSETS.cre.photo1,
+  },
+  {
+    id: 'zakapps-posters',
+    projectId: 'zakapps-product-posters',
+    label: 'ZakApps Posters',
+    category: 'Graphic · Posters',
+    description: 'Dark and light Pricechecker.ai product marketing campaign posters.',
+    frontSrc: ASSETS.zakapps.poster1,
+    backSrc: ASSETS.zakapps.poster2,
   },
 ];
 

@@ -19,17 +19,17 @@ interface ShowcaseItem {
 
 const SHOWCASE_ITEMS: ShowcaseItem[] = [
   {
-    id: 'pricechecker',
-    projectId: 'pricechecker-ai-zakapps',
-    label: 'Pricechecker.ai',
-    category: 'UI/UX & SaaS System View',
-    title: 'Pricechecker.ai — Retail Pricing Intelligence',
-    subtitle: 'Desktop analytics dashboard & dark/light campaign visuals designed in Figma.',
+    id: 'zakapps-posters',
+    projectId: 'zakapps-product-posters',
+    label: 'ZakApps Posters',
+    category: 'Marketing Posters & Campaign',
+    title: 'ZakApps — Pricechecker.ai Product Posters',
+    subtitle: 'Dark & light conversion-focused promotional product posters created for Pricechecker.ai.',
     desktopImage: ASSETS.zakapps.poster1,
     mobileImage: ASSETS.zakapps.poster2,
     photos: [ASSETS.zakapps.poster1, ASSETS.zakapps.poster2],
     externalUrl: RESUME_INFO.figmaPricecheckerUrl,
-    externalLabel: 'Open Figma Prototype',
+    externalLabel: 'View Figma Assessment',
   },
   {
     id: 'vizmaya',

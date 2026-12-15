@@ -16,14 +16,6 @@ interface ExhibitionSlide {
 
 const EXHIBITION_SLIDES: ExhibitionSlide[] = [
   {
-    id: 'pricechecker',
-    projectId: 'pricechecker-ai-zakapps',
-    title: 'Pricechecker.ai — Retail Pricing Intelligence',
-    category: 'Figma · UI/UX',
-    frontSrc: ASSETS.zakapps.poster1,
-    backSrc: ASSETS.zakapps.poster2,
-  },
-  {
     id: 'vizmaya',
     projectId: 'vizmaya-collections-branding',
     title: 'Vīzmaya Collections — Luxury Brand DNA',
@@ -45,6 +37,14 @@ const EXHIBITION_SLIDES: ExhibitionSlide[] = [
     category: 'Print & Folder',
     frontSrc: ASSETS.cre.folderDesign,
     backSrc: ASSETS.cre.photo1,
+  },
+  {
+    id: 'zakapps-posters',
+    projectId: 'zakapps-product-posters',
+    title: 'ZakApps — Pricechecker.ai Posters',
+    category: 'Graphic · Posters',
+    frontSrc: ASSETS.zakapps.poster1,
+    backSrc: ASSETS.zakapps.poster2,
   },
 ];
 

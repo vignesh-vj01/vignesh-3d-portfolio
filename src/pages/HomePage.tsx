@@ -34,7 +34,8 @@ export function HomePage({ onSelectProject, onOpenAI }: HomePageProps) {
       to: '/work?tab=figma',
       cta: `Explore Figma (${countGroup('figma')})`,
       icon: Figma,
-      preview: ASSETS.zakapps.poster1,
+      preview: 'https://my-protofolia-vignesh.vercel.app/assets/images/projects/09.jpg',
+      fallbackPreview: ASSETS.banner.emailSignWithLogo,
     },
     {
       title: 'Behance',
@@ -111,7 +112,7 @@ export function HomePage({ onSelectProject, onOpenAI }: HomePageProps) {
                   <img
                     src={item.preview}
                     alt={item.title}
-                    loading="lazy"
+                    loading="eager"
                     decoding="async"
                     onError={(e) => {
                       if ('fallbackPreview' in item && item.fallbackPreview) {

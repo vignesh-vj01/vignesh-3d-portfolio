@@ -4,6 +4,7 @@ import { ASSETS } from '../data/assetsMap';
 import { RESUME_INFO, Project, PROJECTS_DATA, TOTAL_PROJECTS_COUNT } from '../data/projectsData';
 import { InteractiveCard3D } from './common/InteractiveCard3D';
 import { Link } from '../context/RouterContext';
+import { ProjectVisualPreview } from './ProjectVisualPreview';
 
 const FloatingCreativeSculpture = lazy(() =>
   import('./canvas/FloatingCreativeSculpture').then((m) => ({ default: m.FloatingCreativeSculpture }))
@@ -139,8 +140,8 @@ export function HeroSection({ onSelectProject, projects }: HeroSectionProps) {
                 <div className="w-full rounded-3xl glass-panel p-4 sm:p-5">
                   <div className="w-full h-[310px] sm:h-[360px] lg:h-[390px] rounded-2xl bg-[#090D16] border border-slate-800 flex items-center justify-center p-4">
                     <img
-                      src={ASSETS.zakapps.poster1}
-                      alt="Pricechecker.ai UI preview"
+                      src={ASSETS.vizmaya.moodboard}
+                      alt="Vīzmaya Collections Brand Showcase"
                       className="w-full h-full object-contain rounded-lg"
                     />
                   </div>
@@ -194,15 +195,9 @@ export function HeroSection({ onSelectProject, projects }: HeroSectionProps) {
               className="h-full"
             >
               <div className="group studio-card rounded-2xl overflow-hidden flex flex-col h-full">
-                <div className="relative aspect-[16/10] bg-[#090D16] border-b border-slate-800 p-2.5 flex items-center justify-center overflow-hidden">
-                  <img
-                    src={project.image}
-                    alt={project.title}
-                    loading="lazy"
-                    decoding="async"
-                    className="w-full h-full object-contain rounded-lg transition-transform duration-500 group-hover:scale-[1.03]"
-                  />
-                  <span className="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-[#0B0F17]/85 border border-slate-700/70 text-[10px] font-semibold text-slate-100">
+                <div className="relative aspect-[16/10] bg-[#090D16] border-b border-slate-800 overflow-hidden">
+                  <ProjectVisualPreview project={project} className="w-full h-full" />
+                  <span className="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-[#0B0F17]/85 border border-slate-700/70 text-[10px] font-semibold text-slate-100 pointer-events-none">
                     {project.categoryLabel}
                   </span>
                 </div>
