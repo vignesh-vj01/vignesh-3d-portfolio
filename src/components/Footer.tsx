@@ -47,12 +47,20 @@ export function Footer() {
             <ArrowUpRight className="w-3 h-3" />
           </a>
           <a
-            href={RESUME_INFO.resumeUrl}
+            href={RESUME_INFO.driveVaultUrl}
             target="_blank"
             rel="noopener noreferrer"
             className="hover:text-[#38BDF8] transition-colors inline-flex items-center gap-1"
           >
             <span>Drive</span>
+            <ArrowUpRight className="w-3 h-3" />
+          </a>
+          <a
+            href={RESUME_INFO.resumeUrl}
+            download="Vigneshraj-Resume.pdf"
+            className="hover:text-[#38BDF8] transition-colors inline-flex items-center gap-1"
+          >
+            <span>Resume PDF</span>
             <ArrowUpRight className="w-3 h-3" />
           </a>
           <span className="text-slate-600">·</span>

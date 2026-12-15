@@ -97,12 +97,11 @@ export function HeroSection({ onSelectProject, projects }: HeroSectionProps) {
 
               <a
                 href={RESUME_INFO.resumeUrl}
-                target="_blank"
-                rel="noopener noreferrer"
+                download="Vigneshraj-Resume.pdf"
                 className="inline-flex items-center gap-2 px-4 py-3.5 rounded-full bg-transparent hover:bg-slate-800/60 text-slate-300 hover:text-white font-medium text-xs sm:text-sm border border-slate-700/60 transition-all duration-200"
               >
                 <FileDown className="w-4 h-4 text-[#38BDF8]" />
-                <span>Resume & Vault</span>
+                <span>Download Resume</span>
               </a>
             </div>
 

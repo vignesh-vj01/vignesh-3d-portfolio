@@ -167,12 +167,11 @@ export function HomePage({ onSelectProject, onOpenAI }: HomePageProps) {
           <div className="flex flex-wrap items-center gap-3 shrink-0">
             <a
               href={RESUME_INFO.resumeUrl}
-              target="_blank"
-              rel="noopener noreferrer"
+              download="Vigneshraj-Resume.pdf"
               className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-[#2563EB] hover:bg-[#3B82F6] text-white text-xs font-semibold transition-colors shadow-sm"
             >
               <FileDown className="w-4 h-4" />
-              <span>Download Resume & Assets</span>
+              <span>Download Resume (PDF)</span>
             </a>
             <Link
               to="/about"

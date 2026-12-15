@@ -7,7 +7,7 @@ export function ResourceVault() {
     {
       title: 'Google Drive Portfolio Vault',
       description: 'Raw 3D motion renders, CRE brochures, PPT decks, and commercial assets.',
-      href: RESUME_INFO.resumeUrl,
+      href: RESUME_INFO.driveVaultUrl,
       icon: FolderDown,
       badge: 'Drive Vault',
     },

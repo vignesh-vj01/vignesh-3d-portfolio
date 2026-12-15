@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Menu, X, ArrowUpRight, FileDown, Bot } from 'lucide-react';
+import { Menu, X, FileDown, Bot } from 'lucide-react';
 import { RESUME_INFO } from '../data/projectsData';
 import { Link, useRouter } from '../context/RouterContext';
 
@@ -88,12 +88,11 @@ export function Navbar({ onOpenAI }: NavbarProps) {
 
           <a
             href={RESUME_INFO.resumeUrl}
-            target="_blank"
-            rel="noopener noreferrer"
+            download="Vigneshraj-Resume.pdf"
             className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-[#2563EB] hover:bg-[#3B82F6] text-white text-xs font-semibold tracking-tight transition-all duration-200 whitespace-nowrap shadow-sm"
           >
+            <FileDown className="w-3.5 h-3.5" />
             <span>Resume</span>
-            <ArrowUpRight className="w-3.5 h-3.5" />
           </a>
         </div>
 
@@ -134,13 +133,12 @@ export function Navbar({ onOpenAI }: NavbarProps) {
           })}
           <a
             href={RESUME_INFO.resumeUrl}
-            target="_blank"
-            rel="noopener noreferrer"
+            download="Vigneshraj-Resume.pdf"
             onClick={() => setMobileMenuOpen(false)}
             className="mt-2 w-full py-2.5 rounded-xl bg-[#2563EB] text-white text-center text-xs font-semibold flex items-center justify-center gap-2"
           >
             <FileDown className="w-4 h-4" />
-            <span>Open Drive Vault & Resume</span>
+            <span>Download Resume (PDF)</span>
           </a>
         </div>
       )}

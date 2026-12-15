@@ -40,7 +40,7 @@ const SHOWCASE_ITEMS: ShowcaseItem[] = [
     subtitle: 'Full retail storefront, velvet packaging boxes, shopping bags, and stationery suite.',
     desktopImage: ASSETS.vizmaya.moodboard,
     photos: [ASSETS.vizmaya.moodboard],
-    externalUrl: RESUME_INFO.resumeUrl,
+    externalUrl: RESUME_INFO.driveVaultUrl,
     externalLabel: 'View Drive Assets',
   },
   {

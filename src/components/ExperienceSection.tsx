@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { Building2, Check, Award } from 'lucide-react';
-import { EXPERIENCE_DATA, EDUCATION_DATA, CERTIFICATES_DATA } from '../data/projectsData';
+import { Building2, Check, Award, FileDown } from 'lucide-react';
+import { EXPERIENCE_DATA, EDUCATION_DATA, CERTIFICATES_DATA, RESUME_INFO } from '../data/projectsData';
 
 export function ExperienceSection() {
   const [activeTab, setActiveTab] = useState<'experience' | 'education' | 'certificates'>('experience');
@@ -9,8 +9,18 @@ export function ExperienceSection() {
     <section id="experience" className="py-16 md:py-24 px-4 sm:px-6 md:px-8 max-w-7xl mx-auto border-t border-slate-800/80">
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
         <div>
-          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/25 text-[#38BDF8] text-xs font-semibold w-fit mb-3">
-            <span>VERIFIED RESUME TIMELINE</span>
+          <div className="flex flex-wrap items-center gap-3 mb-3">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/25 text-[#38BDF8] text-xs font-semibold w-fit">
+              <span>VERIFIED RESUME TIMELINE</span>
+            </div>
+            <a
+              href={RESUME_INFO.resumeUrl}
+              download="Vigneshraj-Resume.pdf"
+              className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#2563EB] hover:bg-[#3B82F6] text-white text-xs font-semibold transition-colors"
+            >
+              <FileDown className="w-3.5 h-3.5" />
+              <span>Download Resume (PDF)</span>
+            </a>
           </div>
           <h2 className="font-heading font-bold text-3xl sm:text-4xl md:text-5xl text-[#F8FAFC] tracking-tight">
             Experience, Education & Certifications
